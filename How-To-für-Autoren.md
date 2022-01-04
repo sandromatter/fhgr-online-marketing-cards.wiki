@@ -3,7 +3,7 @@
 ## Erfassen einer neuen Karte
 Die Dateien der jeweiligen Posts befinden sich im Ordner [_posts](https://github.com/sandromatter/fhgr-online-marketing-cards/tree/main/_posts). Im Folder [_drafts](https://github.com/sandromatter/fhgr-online-marketing-cards/tree/main/_drafts) befindet sich eine Vorlage zur Erstellung einer neuen Karte. Entwürfe können im Ordner _drafts gesichert werden, ohne dass diese auf der Webseite sichtbar sind.
 
-Damit Jekyll einen Post im Ordner als solchen erkennt, muss die Datei nach folgendem Muster benannt werden:
+Damit Jekyll einen Post im Ordner als solchen erkennt, muss die Datei nach folgendem Muster benannt werden:  
 `YYYY-MM-DD-(dateiname).md`
 
 Die Dateien sind nach Datum und alphabetisch sortiert.
