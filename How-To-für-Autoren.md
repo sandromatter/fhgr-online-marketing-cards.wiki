@@ -1,11 +1,21 @@
 # Autoren
 
-## Aktualisieren der Webseite
-Die Webseite der Onlineausgabe der FHGR Online Marketing Cards [sandromatter.github.io/fhgr-online-marketing-cards](https://sandromatter.github.io/fhgr-online-marketing-cards) wird automatisch bei einem Push auf den «Main»-Branch im GitHub-Repo aktualisiert. Textanpassungen können direkt an den .md Markdownfiles vorgenommen werden.
-
-
 ## Erfassen einer neuen Karte
-Die Dateien der jeweiligen Posts befinden sich im Ordner [_posts](https://github.com/sandromatter/fhgr-online-marketing-cards/tree/main/_posts). Im Folder [_drafts](https://github.com/sandromatter/fhgr-online-marketing-cards/tree/main/_drafts) befindet sich eine Vorlage zur Erstellung einer neuen Karte.
+Die Dateien der jeweiligen Posts befinden sich im Ordner [_posts](https://github.com/sandromatter/fhgr-online-marketing-cards/tree/main/_posts). Im Folder [_drafts](https://github.com/sandromatter/fhgr-online-marketing-cards/tree/main/_drafts) befindet sich eine Vorlage zur Erstellung einer neuen Karte. Entwürfe können im Ordner _drafts gesichert werden, ohne dass diese auf der Webseite sichtbar sind.
+
+Damit Jekyll einen Post im Ordner als solchen erkennt, muss die Datei nach folgendem Muster benannt werden:
+`YYYY-MM-DD-(dateiname).md`
+
+Die Dateien sind nach Datum und alphabetisch sortiert.
+
+| Datum | Alphabet |
+|-------|----------|
+|2021-12-01|a     |
+|2021-12-01|a     |
+|2021-12-01|a     |
+|2021-12-01|a     |
+|2021-12-01|a     |
+|2021-12-01|a     |
 
 Zwingend benötigt werden die Variablen im Front-Matter in der Einleitung der Datei:
 
@@ -21,8 +31,12 @@ Zwingend benötigt werden die Variablen im Front-Matter in der Einleitung der Da
     kosten: 1/5 (Icons werden automatisch im JS generiert)
     effektivitaet: 1/5 (Icons werden automatisch im JS generiert)
     description: >
-        Beschreibung der Karte. Lorem ipsum dolor sit amet, consetetur sadipscing elitr. (Beschreibung/Einleitung der Karte. Auch Meta und Open Graph Description.)
+        Beschreibung der Karte. Lorem ipsum dolor sit amet, consetetur sadipscing elitr.
+        (Beschreibung/Einleitung der Karte. Auch Meta und Open Graph Description.)
     ---
 
 Alles weitere kann im Post als Markdown geschrieben werden:
 [Mastering Markdown auf Github](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+
+## Aktualisieren der Webseite
+Die Webseite der Onlineausgabe der FHGR Online Marketing Cards [sandromatter.github.io/fhgr-online-marketing-cards](https://sandromatter.github.io/fhgr-online-marketing-cards) wird automatisch bei einem Push auf den «Main»-Branch im GitHub-Repo aktualisiert und neu gebaut. Textanpassungen können direkt an den .md Markdownfiles vorgenommen werden. 
