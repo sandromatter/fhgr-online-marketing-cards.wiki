@@ -7,15 +7,12 @@ Damit Jekyll einen Post im Ordner als solchen erkennt, muss die Datei nach folge
 `YYYY-MM-DD-(dateiname).md`
 
 Die Dateien sind nach Datum und alphabetisch sortiert.
+Neue Dateien müssen zwischen dem jeweiligen Datumsbereich der nächstenliegenden Karten platziert werden. 
 
 | Datum | Alphabet |
 |-------|----------|
-|2021-12-01|a     |
-|2021-12-01|a     |
-|2021-12-01|a     |
-|2021-12-01|a     |
-|2021-12-01|a     |
-|2021-12-01|a     |
+| 2021-12-01 bis 2021-01-01 | a bis l |
+| 2020-12-01 bis 2021-03-01 | n bis v |
 
 Zwingend benötigt werden die Variablen im Front-Matter in der Einleitung der Datei:
 
