@@ -11,8 +11,8 @@ Neue Dateien müssen zwischen dem jeweiligen Datumsbereich der nächstenliegende
 
 | Datum | Alphabet |
 |-------|----------|
-| 2021-12-01 bis 2021-01-01 | a bis l |
-| 2020-12-01 bis 2021-03-01 | n bis v |
+| 2021-12-01 bis 2021-01-01 | A bis L |
+| 2020-12-01 bis 2021-03-01 | N bis V |
 
 Zwingend benötigt werden die Variablen im Front-Matter in der Einleitung der Datei:
 
