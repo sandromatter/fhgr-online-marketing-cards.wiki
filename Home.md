@@ -3,6 +3,6 @@ Die Online Marketing Cards der FH Graubünden helfen, um Kundeninteraktionen üb
 
 Die Onlineausgabe der FHGR Online Marketing Cards [sandromatter.github.io/fhgr-online-marketing-cards](https://sandromatter.github.io/fhgr-online-marketing-cards) wird in Zukunft regelmässig von den Autoren und Studierenden der Fachhochschule Graubünden aktualisiert und auf dem neuesten Stand gehalten.
 
-Anleitung zum Aktualisieren der Seite für:
+**Anleitung zum Aktualisieren der Seite für:**
 - [Autoren](https://github.com/sandromatter/fhgr-online-marketing-cards/wiki/autoren) 
 - [Entwickler](https://github.com/sandromatter/fhgr-online-marketing-cards/wiki/entwickler)
