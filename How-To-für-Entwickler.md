@@ -31,10 +31,10 @@ Die aktuellen Dependencies um das Projekt lokal zu testen befinden sich im Gemfi
 - Simple Jekyll Search: https://github.com/christian-fei/Simple-Jekyll-Search
 - Jekyll-Minifier: https://github.com/Mendeo/jekyll-minifier
 
-### Updaten der Seite
+## Updaten der Seite
 Die JS und SCSS Dateien befinden sich im Verzeichnis [assets](https://github.com/sandromatter/fhgr-online-marketing-cards/tree/main/assets), die HTML-Dateien als Partials in [_layouts](https://github.com/sandromatter/fhgr-online-marketing-cards/tree/main/_layouts) und [_includes](https://github.com/sandromatter/fhgr-online-marketing-cards/tree/main/_includes).
 
-### Aktualisieren der Seite
+## Aktualisieren der Seite
 Im Repository ist der GitHub-Actions Workflow `pages-build-deployment` aktiv. Ein Push der auf den Main-Branch führt als Trigger zum starten des Workflows. Textanpassungen können also direkt an den .md Markdownfiles vorgenommen werden.
 
 **❗️❗️❗️ Anpassungen an SCSS, JS und HTML sollten immer auf einem neuen Branch erstellt werden, bevor diese mit Main gemergt werden ❗️❗️❗️**
